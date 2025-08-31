@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Jesús - Black Steel Parts">
+  <meta name="description" content="Portafolio personal y empresarial de Jesús, fundador de Black Steel Parts. Comercialización de tecnología para empresas y personas.">
+  <meta name="keywords" content="Black Steel Parts, tecnología, portafolio, HTML, contacto, blog, productos, multimedia">
+  <title>Jesús | Black Steel Parts</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f4; }
+    header, footer { background-color: #222; color: #fff; text-align: center; padding: 20px; }
+    nav ul { list-style: none; display: flex; justify-content: center; gap: 20px; background-color: #333; margin: 0; padding: 10px; }
+    nav ul li a { color: #fff; text-decoration: none; }
+    nav ul li a:hover { text-decoration: underline; }
+    main { max-width: 1000px; margin: auto; padding: 20px; }
+    section { margin-bottom: 40px; }
+    form input, form textarea, form select { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+    form label { margin-top: 10px; display: block; }
+    form button { margin-top: 15px; padding: 10px 20px; background-color: #222; color: #fff; border: none; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    aside { background-color: #eee; padding: 15px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jesús | Black Steel Parts</h1>
+    <p>Entusiasta de la tecnología y fundador de <a href="https://bspstore.com.co" target="_blank" style="color:rgb(250, 250, 250);">bspstore.com.co</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#multimedia">Multimedia</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy Jesús, entusiasta de la tecnología y fundador de Black Steel Parts, empresa dedicada a la comercialización de equipos y soluciones tecnológicas para empresas y personas.</p>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <article>
+        <h3>Transformación digital para pymes</h3>
+        <p>Explora cómo la tecnología puede impulsar la eficiencia y competitividad de pequeñas empresas.</p>
+        <img src="descarga.jpg" alt="Transformación digital" width="300">
+      </article>
+      <article>
+        <h3>Educación tecnológica en el aula</h3>
+        <p>Ideas para integrar HTML, CSS y pensamiento sistémico en la enseñanza secundaria.</p>
+        <img src="Educación tecnológica.jpg" alt="Educación tecnológica" width="300">
+      </article>
+      <aside>
+        <h4>Notas del autor</h4>
+        <p>Estos artículos reflejan mi experiencia como educador y estratega digital en Colombia.</p>
+      </aside>
+    </section>
+
+    <section id="multimedia">
+      <h2>Multimedia</h2>
+      <h3>Videos</h3>
+      <video controls width="200" height="400">
+        <source src="1.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <video controls width="200" height="400">
+        <source src="2.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="Black_Sabbath_Paranoid_Ringtone.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+      </audio>
+    </section>
+
+    <section id="productos">
+      <h2>Productos destacados</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mouse Gamer Phoenix</td>
+            <td>Alta precisión y diseño ergonómico</td>
+            <td>$89.000</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>Headset Corsair HS35</td>
+            <td>Sonido estéreo y micrófono integrado</td>
+            <td>$186.000</td>
+            <td>2</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">Total productos: 3</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="contacto">
+      <h2>Formulario de contacto</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required minlength="2">
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" pattern="\\d{10}" title="Ingrese 10 dígitos" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+
+        <label for="tipo">Tipo de consulta:</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Seleccione</option>
+          <option value="tecnologia">Entusiasta de la tecnología</option>
+          <option value="comercial">Comercial</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jesús | Black Steel Parts</p>
+    <p><a href="#sobre-mi">Volver arriba</a></p>
+  </footer>
+
+</body>
+</html>
